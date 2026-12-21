@@ -1,0 +1,18 @@
+{
+	"schemaVersion": 1,
+	"id": "avatarmenu",
+	"version": "${version}",
+	"name": "Avatar Menu",
+	"description": "Right Shift menu: Korblox leg, Headless + steampunk horns, and Roblox-style movement animations.",
+	"authors": ["You"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": { "client": ["com.avatarmenu.AvatarMenuClient"] },
+	"mixins": [{ "config": "avatarmenu.client.mixins.json", "environment": "client" }],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
